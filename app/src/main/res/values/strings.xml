@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">EmpleoLocal</string>
+
+    <!-- ==================== LOGIN ACTIVITY ==================== -->
+    <string name="login_bienvenido">Bienvenido</string>
+    <string name="login_subtitulo">Ingresa tus credenciales para continuar.</string>
+    <string name="login_olvide_contrasena">¿Olvidaste tu contraseña?</string>
+    <string name="login_button_iniciar">Iniciar Sesión →</string>
+    <string name="login_o_accede_con">O ACCEDE CON</string>
+    <string name="login_button_google">Continuar con Google</string>
+    <string name="login_no_tienes_cuenta">¿No tienes cuenta?</string>
+    <string name="login_button_registro">Regístrate</string>
+    <string name="login_bienvenido_usuario">¡Bienvenido %1$s!</string>
+    <string name="login_google_desarrollo">Google Sign-In - En desarrollo</string>
+
+    <!-- ==================== LABELS ==================== -->
+    <string name="label_email">CORREO ELECTRÓNICO</string>
+    <string name="label_contrasena">CONTRASEÑA</string>
+    <string name="placeholder_email">ejemplo@correo.com</string>
+    <string name="placeholder_password">••••••••</string>
+
+    <!-- ==================== ERRORES ==================== -->
+    <string name="error_contrasena_vacia">La contraseña no puede estar vacía</string>
+    <string name="error_respuesta_invalida">Error: respuesta del servidor inválida</string>
+    <string name="error_datos_incompletos">Error: datos incompletos del usuario</string>
+    <string name="error_login_generico">Error al iniciar sesión. Intenta de nuevo.</string>
+
+</resources>
