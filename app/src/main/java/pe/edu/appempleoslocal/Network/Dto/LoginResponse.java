@@ -1,13 +1,13 @@
 package pe.edu.appempleoslocal.Network.Dto;
 
 import com.google.gson.annotations.SerializedName;
-import com.google.gson.JsonObject;
+import pe.edu.appempleoslocal.Models.Entities.Empresa;
+import pe.edu.appempleoslocal.Models.Entities.Postulante;
 import pe.edu.appempleoslocal.Models.Entities.Usuario;
 
 /**
- * DTO para la respuesta de login.
- * Contiene el token JWT y los datos del usuario autenticado.
- * El usuario puede ser un objeto genérico (JsonObject) o deserializarse a Postulante/Empresa.
+ * DTO para la respuesta de autenticación (Login y Registro).
+ * Mapea la estructura devuelta por la API C#: { token, usuario: { Usuario, Postulante/Empresa } }
  */
 public class LoginResponse {
 
@@ -15,36 +15,7 @@ public class LoginResponse {
     private String token;
 
     @SerializedName("usuario")
-    private Usuario usuario;
-
-    @SerializedName("rol")
-    private String rol;
-
-    @SerializedName("mensaje")
-    private String mensaje;
-
-    @SerializedName("exitoso")
-    private Boolean exitoso;
-
-    // ==================== CONSTRUCTORES ====================
-
-    public LoginResponse() {
-    }
-
-    public LoginResponse(String token, Usuario usuario) {
-        this.token = token;
-        this.usuario = usuario;
-        this.exitoso = true;
-    }
-
-    public LoginResponse(String token, Usuario usuario, String rol) {
-        this.token = token;
-        this.usuario = usuario;
-        this.rol = rol;
-        this.exitoso = true;
-    }
-
-    // ==================== GETTERS Y SETTERS ====================
+    private UserData usuarioData;
 
     public String getToken() {
         return token;
@@ -54,48 +25,37 @@ public class LoginResponse {
         this.token = token;
     }
 
-    public Usuario getUsuario() {
-        return usuario;
+    public UserData getUsuarioData() {
+        return usuarioData;
     }
 
-    public void setUsuario(Usuario usuario) {
-        this.usuario = usuario;
+    public void setUsuarioData(UserData usuarioData) {
+        this.usuarioData = usuarioData;
     }
 
-    public String getRol() {
-        return rol;
-    }
+    /**
+     * Clase interna para manejar el objeto anidado "usuario" de la API.
+     */
+    public static class UserData {
+        @SerializedName("Usuario")
+        private Usuario usuarioBase;
 
-    public void setRol(String rol) {
-        this.rol = rol;
-    }
+        @SerializedName("Postulante")
+        private Postulante postulante;
 
-    public String getMensaje() {
-        return mensaje;
-    }
+        @SerializedName("Empresa")
+        private Empresa empresa;
 
-    public void setMensaje(String mensaje) {
-        this.mensaje = mensaje;
-    }
+        public Usuario getUsuarioBase() {
+            return usuarioBase;
+        }
 
-    public Boolean getExitoso() {
-        return exitoso;
-    }
+        public Postulante getPostulante() {
+            return postulante;
+        }
 
-    public void setExitoso(Boolean exitoso) {
-        this.exitoso = exitoso;
-    }
-
-    // ==================== MÉTODOS ====================
-
-    @Override
-    public String toString() {
-        return "LoginResponse{" +
-                "token='" + (token != null ? token.substring(0, Math.min(10, token.length())) + "..." : "null") + '\'' +
-                ", rol='" + rol + '\'' +
-                ", usuario=" + usuario +
-                ", exitoso=" + exitoso +
-                '}';
+        public Empresa getEmpresa() {
+            return empresa;
+        }
     }
 }
-

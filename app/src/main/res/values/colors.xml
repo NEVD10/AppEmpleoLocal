@@ -4,6 +4,25 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 
+    <!-- Custom Colors for UI -->
+    <color name="blue_500">#3B82F6</color>
+    <color name="blue_50">#EFF6FF</color>
+    <color name="gray_100">#F1F5F9</color>
+    <color name="gray_200">#E2E8F0</color>
+    <color name="gray_300">#CBD5E1</color>
+    <color name="gray_500">#64748B</color>
+    <color name="gray_900">#0F172A</color>
+
+    <!-- Status Colors -->
+    <color name="estado_enviada">#EFF6FF</color>
+    <color name="estado_enviada_texto">#3B82F6</color>
+    <color name="estado_visto">#F5F3FF</color>
+    <color name="estado_visto_texto">#8B5CF6</color>
+    <color name="estado_entrevista">#FEF3C7</color>
+    <color name="estado_entrevista_texto">#D97706</color>
+    <color name="estado_finalizada">#F1F5F9</color>
+    <color name="estado_finalizada_texto">#475569</color>
+
     <!-- Material Design 3 - Primary Colors -->
     <color name="md_theme_primary">#0D5CFF</color>
     <color name="md_theme_onPrimary">#FFFFFF</color>

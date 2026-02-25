@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="tipos_documento">
+        <item>Seleccione tipo</item>
+        <item>DNI</item>
+        <item>CE</item>
+        <item>RUC</item>
+    </string-array>
+
+    <string-array name="departamentos">
+        <item>Seleccione departamento</item>
+        <item>Lima</item>
+        <item>Arequipa</item>
+        <item>Cusco</item>
+        <item>La Libertad</item>
+    </string-array>
+
+    <!-- Ejemplo simplificado de provincias para Lima -->
+    <string-array name="provincias_lima">
+        <item>Seleccione provincia</item>
+        <item>Lima</item>
+        <item>Cañete</item>
+        <item>Huaral</item>
+    </string-array>
+
+    <!-- Ejemplo simplificado de distritos para Lima Cercado -->
+    <string-array name="distritos_lima_lima">
+        <item>Seleccione distrito</item>
+        <item>Cercado de Lima</item>
+        <item>Miraflores</item>
+        <item>San Isidro</item>
+        <item>Santiago de Surco</item>
+    </string-array>
+</resources>

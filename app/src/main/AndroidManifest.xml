@@ -2,15 +2,11 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
-    <!-- Permisos de Internet y Ubicación -->
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
-
-    <!-- Permisos opcionales para mejor experiencia -->
-    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
 
     <application
         android:allowBackup="true"
@@ -21,199 +17,23 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.AppEmpleosLocal"
+        android:usesCleartextTraffic="true"
         tools:targetApi="31">
-        <!-- android:networkSecurityConfig="@xml/network_security_config" (Comentado porque no existe el recurso) -->
 
-        <!-- Meta-data para Google Maps API (Comentado porque falta la API Key en strings.xml)
-        <meta-data
-            android:name="com.google.android.geo.API_KEY"
-            android:value="@string/google_maps_key" />
-        -->
-
-        <!-- Actividad Principal: LoginActivity -->
         <activity
             android:name=".Controllers.Auth.LoginActivity"
-            android:exported="true"
-            android:theme="@style/Theme.AppEmpleosLocal">
+            android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
 
-        <!-- Activities de Autenticación (Comentadas porque no existen los archivos)
-        <activity
-            android:name=".Controllers.Auth.SeleccionRolActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Auth.RegistroPostulantePaso1Activity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Auth.RegistroPostulantePaso2Activity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Auth.RegistroPostulantePaso3Activity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Auth.RecuperarContrasenaActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-        -->
-
-        <!-- Activities del Postulante (Comentadas porque no existen los archivos)
-        <activity
-            android:name=".Controllers.Postulante.DashboardPostulanteActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Postulante.MapaOfertasActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Postulante.FiltrosOfertasActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Postulante.DetalleOfertaActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Postulante.ConfirmarPostulacionActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Postulante.PostulacionExitosaActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Postulante.MisPostulacionesActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Postulante.OfertasGuardadasActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Postulante.CalendarioFeriasActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Postulante.PerfilPostulanteActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Postulante.EditarDatosPersonalesActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Postulante.EditarEnlacesActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Postulante.GestionarHabilidadesActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Postulante.NotificacionesActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Postulante.PerfilEmpresaActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Postulante.ResenasEmpresaActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Postulante.EmpleosEmpresaActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Postulante.CalificarEmpresaActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-        -->
-
-        <!-- Activities de la Empresa (Comentadas porque no existen los archivos)
-        <activity
-            android:name=".Controllers.Empresa.DashboardEmpresaActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Empresa.MisPublicacionesActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Empresa.GestionPostulantesActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Empresa.CambiarEstadoPostulanteActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Empresa.PerfilCandidatoActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Empresa.PerfilCorporativoActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-        -->
-
-        <!-- Activities de Admin (Comentadas porque no existen los archivos)
-        <activity
-            android:name=".Controllers.Admin.PanelAdminActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-
-        <activity
-            android:name=".Controllers.Admin.GestionEmpresasActivity"
-            android:exported="false"
-            android:theme="@style/Theme.AppEmpleosLocal" />
-        -->
-
-        <!-- Servicio de Firebase Cloud Messaging (Comentado porque no existe el archivo)
-        <service
-            android:name=".Services.Firebase.MyFirebaseMessagingService"
-            android:exported="false">
-            <intent-filter>
-                <action android:name="com.google.firebase.MESSAGING_EVENT" />
-            </intent-filter>
-        </service>
-        -->
+        <activity android:name=".Controllers.Auth.SeleccionRolActivity" />
+        <activity android:name=".Controllers.Auth.RegistroPostulantePaso1Activity" />
+        <activity android:name=".Controllers.Auth.RegistroPostulantePaso2Activity" />
+        <activity android:name=".Controllers.Auth.RegistroPostulantePaso3Activity" />
+        <activity android:name=".Controllers.Postulante.DashboardPostulanteActivity" />
 
     </application>
-
 </manifest>

@@ -9,10 +9,8 @@ public class Constantes {
     // ==================== API REST ====================
     /**
      * URL base del servidor API en C#.
-     * Para emulador de Android: http://10.0.2.2:5000/api/
-     * Para dispositivo físico: reemplazar con la IP del servidor (ej. http://192.168.1.100:5000/api/)
      */
-    public static final String BASE_URL = "http://10.0.2.2:5000/api/";
+    public static final String BASE_URL = "http://aplicadaunc.somee.com/api/";
 
     // Timeouts (en segundos)
     public static final int CONNECT_TIMEOUT = 30;
@@ -36,7 +34,7 @@ public class Constantes {
     // ==================== PREFERENCIAS ====================
     // Claves para DataStore/SharedPreferences
     public static final String PREF_TOKEN = "token_jwt";
-    public static final String PREF_ROL = "rol_usuario"; // "POSTULANTE", "EMPRESA", "ADMIN"
+    public static final String PREF_ROL = "rol_usuario"; // "Postulante", "Empresa", "Admin"
     public static final String PREF_USUARIO_ID = "usuario_id";
     public static final String PREF_USUARIO_EMAIL = "usuario_email";
     public static final String PREF_USUARIO_OBJETO = "usuario_objeto"; // JSON del usuario
@@ -47,16 +45,17 @@ public class Constantes {
     public static final String PREF_UBICACION_ULTIMA = "ubicacion_ultima"; // JSON con lat/lon
 
     // ==================== ROLES DE USUARIO ====================
-    public static final String ROL_POSTULANTE = "POSTULANTE";
-    public static final String ROL_EMPRESA = "EMPRESA";
-    public static final String ROL_ADMIN = "ADMIN";
+    public static final String ROL_POSTULANTE = "Postulante";
+    public static final String ROL_EMPRESA = "Empresa";
+    public static final String ROL_ADMIN = "Admin";
 
     // ==================== ESTADOS DE POSTULACIÓN ====================
-    public static final String POSTULACION_ESTADO_ENVIADO = "ENVIADO";
-    public static final String POSTULACION_ESTADO_EN_REVISION = "EN_REVISION";
+    public static final String POSTULACION_ESTADO_ENVIADO = "ENVIADA";
+    public static final String POSTULACION_ESTADO_EN_REVISION = "VISTO";
     public static final String POSTULACION_ESTADO_ENTREVISTA = "ENTREVISTA";
     public static final String POSTULACION_ESTADO_SELECCIONADO = "SELECCIONADO";
     public static final String POSTULACION_ESTADO_RECHAZADO = "RECHAZADO";
+    public static final String POSTULACION_ESTADO_FINALIZADA = "FINALIZADA";
 
     // ==================== ESTADOS DE OFERTA ====================
     public static final String OFERTA_ESTADO_ACTIVA = "ACTIVA";
@@ -71,8 +70,8 @@ public class Constantes {
 
     // ==================== TIPOS DE DOCUMENTO ====================
     public static final String TIPO_DOCUMENTO_DNI = "DNI";
-    public static final String TIPO_DOCUMENTO_PASAPORTE = "PASAPORTE";
-    public static final String TIPO_DOCUMENTO_CARNET_EXTRANGERIA = "CARNET_EXTRANGERIA";
+    public static final String TIPO_DOCUMENTO_CE = "CE";
+    public static final String TIPO_DOCUMENTO_RUC = "RUC";
 
     // ==================== NIVELES EDUCATIVOS ====================
     public static final String EDUCACION_SECUNDARIA = "SECUNDARIA";
@@ -146,4 +145,3 @@ public class Constantes {
         throw new AssertionError("No se puede instanciar la clase Constantes");
     }
 }
-
